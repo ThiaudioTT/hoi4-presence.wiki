@@ -2,7 +2,7 @@
 
 # How the presence works??
 
-We have 3 scripts:
+We have 4 scripts:
 
 - setup.exe
 - runRPC.bat
