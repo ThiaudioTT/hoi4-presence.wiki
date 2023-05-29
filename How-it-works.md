@@ -1,4 +1,6 @@
-# How it works?
+<img src="https://github.com/ThiaudioTT/hoi4-presence/assets/43919529/ed45553f-787e-4103-b091-194ff31462a8" alt="Pom-pom" width="700px">
+
+# How the presence works??
 
 We have 3 scripts:
 
