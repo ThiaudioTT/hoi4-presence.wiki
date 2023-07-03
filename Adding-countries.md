@@ -1,4 +1,4 @@
-# How do add a country?
+# How to add a country?
 
 You pick the country in this list -> https://hoi4.paradoxwikis.com/Countries
 
