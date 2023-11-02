@@ -1,3 +1,5 @@
+Want to compile from source? See [Compiling from source](https://github.com/ThiaudioTT/hoi4-presence/wiki/Compiling-from-source)
+
 ## Downloading and installing
 
 Download the lastest presence from [Releases](https://github.com/ThiaudioTT/hoi4-presence/releases).
